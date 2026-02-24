@@ -2,9 +2,11 @@ package cz.upce.fei.nnpia.context.config;
 
 import cz.upce.fei.nnpia.context.beans.Vehicle;
 import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
 @Configuration
+@ComponentScan(basePackages = {"cz.upce.fei.nnpia.context.beans"})
 public class ProjectConfig {
 
     /*

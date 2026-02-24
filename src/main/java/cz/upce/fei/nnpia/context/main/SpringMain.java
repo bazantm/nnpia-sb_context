@@ -2,17 +2,19 @@ package cz.upce.fei.nnpia.context.main;
 
 import cz.upce.fei.nnpia.context.beans.Vehicle;
 import cz.upce.fei.nnpia.context.config.ProjectConfig;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
+@SpringBootApplication
 public class SpringMain {
 
 
     public static void main(String[] args) {
-//tento objekt je mimo context
 
-//        Vehicle veh = new Vehicle();
-//        veh.setName("Honda City");
-//        System.out.println("Vehicle name from non-spring context is: " + veh.getName());
+        //tento objekt je mimo context
+        Vehicle veh = new Vehicle();
+        veh.setName("Honda City");
+        System.out.println("Vehicle name from non-spring context is: " + veh.getName());
 
     /*
     The var keyword was introduced in Java 10. Type inference is used in
